@@ -1,0 +1,8 @@
+Flask/
+
+MLFLOW/mlruns/
+MLFLOW/venv/
+
+__pycache__/
+*.pyc
+.env
